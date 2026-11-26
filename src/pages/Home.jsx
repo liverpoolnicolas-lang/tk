@@ -47,7 +47,7 @@ export default function Home() {
             )}
 
             <h1 className="hero-title">
-              Todo lo que tu taller necesita en TK Truck Tools
+              Todo lo que tu taller necesita en TK Truck Tools.
             </h1>
 
             <form className="hero-search" onSubmit={buscar} role="search">
