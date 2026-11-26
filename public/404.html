@@ -2,11 +2,13 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <title>Correa Tools</title>
+    <title>TK Truck Tools</title>
     <script>
       // Truco para GitHub Pages: redirige /producto/slug a /?/producto/slug
       // React Router lo interpreta correctamente al cargar (main.jsx decodifica el ?/)
-      var segmentCount = 1; // 0 = el sitio está en la raíz del dominio (correatools.com.co)
+      // segmentCount lo ajusta SOLO el build según la base (vite.config.js):
+      // 0 = sitio en la raíz del dominio, 1 = sitio en una carpeta como /tk/. No hace falta editarlo.
+      var segmentCount = 0;
       var l = window.location;
       l.replace(
         l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') +
