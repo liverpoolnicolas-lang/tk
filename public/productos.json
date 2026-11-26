@@ -1,0 +1,543 @@
+[
+  {
+    "id": "TK001",
+    "nombre": "Desmontadora Portátil Para Llantas De Camión",
+    "slug": "desmontadora-portatil-para-llantas-de-camion",
+    "descripcion": "Desmontadora portátil para llantas de camión.",
+    "puntos": [],
+    "categoria": "Desmontadoras de llantas",
+    "imagen": "TK001.jpg"
+  },
+  {
+    "id": "TK002",
+    "nombre": "Desmontadora Automática de Ruedas Hasta 26”",
+    "slug": "desmontadora-automatica-de-ruedas-hasta-26",
+    "descripcion": "Desmontadora automática de ruedas para rines de hasta 26 pulgadas.",
+    "puntos": [],
+    "categoria": "Desmontadoras de llantas",
+    "imagen": "TK002.jpg"
+  },
+  {
+    "id": "TK003",
+    "nombre": "Desmontadora De Rueda 3 Pedales Hasta Rin 24”",
+    "slug": "desmontadora-de-rueda-3-pedales-hasta-rin-24",
+    "descripcion": "Desmontadora de rueda de 3 pedales para rines de hasta 24 pulgadas.",
+    "puntos": [],
+    "categoria": "Desmontadoras de llantas",
+    "imagen": "TK003.jpg"
+  },
+  {
+    "id": "TK004",
+    "nombre": "Desmontadora De Rueda Con Brazo Auxiliar Rin 26”",
+    "slug": "desmontadora-de-rueda-con-brazo-auxiliar-rin-26",
+    "descripcion": "Desmontadora de rueda con brazo auxiliar para rines de 26 pulgadas.",
+    "puntos": [],
+    "categoria": "Desmontadoras de llantas",
+    "imagen": "TK004.jpg"
+  },
+  {
+    "id": "TK005",
+    "nombre": "Desmontadora 3 Pedales TK536",
+    "slug": "desmontadora-3-pedales-tk536",
+    "descripcion": "Desmontadora de neumáticos semiautomática TK536 de 3 pedales, con calibrador de aire incorporado y capacidad para rines de hasta 24. Funciona a 220 V y tiene garantía de 12 meses.",
+    "puntos": [
+      "3 pedales",
+      "Voltaje: 220 V",
+      "Capacidad para rines hasta 24",
+      "Calibrador de aire incorporado",
+      "Frecuencia: 60 Hz",
+      "Potencia: 1.5 kW",
+      "Garantía: 12 meses"
+    ],
+    "categoria": "Desmontadoras de llantas",
+    "imagen": "TK005.jpeg"
+  },
+  {
+    "id": "TK006",
+    "nombre": "Desmontadora TK897 de 4 pedales",
+    "slug": "desmontadora-tk897-de-4-pedales",
+    "descripcion": "Desmontadora TK897 semiautomática de 4 pedales para rines de hasta 26 pulgadas, con despegador y botellas neumáticas de alta presión, tanque de reserva y pedales metálicos. Opera a 110 V y tiene garantía de 12 meses.",
+    "puntos": [
+      "4 pedales",
+      "Voltaje: 110 V",
+      "Tanque de reserva",
+      "Despegador de alta presión",
+      "Capacidad para rines hasta 26 pulgadas",
+      "Sistema semiautomático",
+      "Botellas neumáticas de alta presión",
+      "Pedales metálicos",
+      "Garantía: 12 meses"
+    ],
+    "categoria": "Desmontadoras de llantas",
+    "imagen": "TK006.jpeg"
+  },
+  {
+    "id": "TK007",
+    "nombre": "Llave de impacto neumática 1901",
+    "slug": "llave-de-impacto-neumatica-1901",
+    "nuevo": true,
+    "descripcion": "Llave de impacto neumática de uso pesado, diseñada para ofrecer una potencia excepcional y un alto rendimiento en trabajos exigentes. Cuenta con un torque máximo de 4.000 Nm, estructura resistente y tecnología que permite reducir el ruido y el consumo de aire. Ideal para trabajos industriales y mecánicos que requieren gran fuerza y eficiencia.",
+    "puntos": [
+      "Torque máximo de 4.000 Nm",
+      "Peso de 12,5 kg",
+      "Cuadrante de 1 pulgada",
+      "Consumo de aire de 13 CFM",
+      "Mayor fuerza de torsión",
+      "Diseño de menor peso",
+      "Funcionamiento con menos ruido",
+      "Menor consumo de aire",
+      "Construcción para trabajo pesado",
+      "Garantía de 12 meses"
+    ],
+    "categoria": "Llaves y pistolas de impacto",
+    "imagenes": ["TK007.jpeg", "TK007-2.jpeg"]
+  },
+  {
+    "id": "TK008",
+    "nombre": "Destornillador de Impacto",
+    "slug": "destornillador-de-impacto",
+    "descripcion": "Destornillador de impacto.",
+    "puntos": [],
+    "categoria": "Llaves y pistolas de impacto",
+    "imagen": "TK008.jpg"
+  },
+  {
+    "id": "TK009",
+    "nombre": "Pistola de Impacto para Trabajo Pesado",
+    "slug": "pistola-de-impacto-para-trabajo-pesado",
+    "descripcion": "Pistola de impacto para trabajo pesado.",
+    "puntos": [],
+    "categoria": "Llaves y pistolas de impacto",
+    "imagen": "TK009.jpg"
+  },
+  {
+    "id": "TK010",
+    "nombre": "Combo Inalámbrico de Taladro y Pistola de Impacto",
+    "slug": "combo-inalambrico-de-taladro-y-pistola-de-impacto",
+    "descripcion": "Combo inalámbrico de taladro y pistola de impacto.",
+    "puntos": [],
+    "categoria": "Llaves y pistolas de impacto",
+    "imagen": "TK010.jpg"
+  },
+  {
+    "id": "TK011",
+    "nombre": "Pistola de Impacto de 1/2” Inalámbrica con Accesorios",
+    "slug": "pistola-de-impacto-de-1-2-inalambrica-con-accesorios",
+    "descripcion": "Pistola de impacto de 1/2 pulgada inalámbrica con accesorios.",
+    "puntos": [],
+    "categoria": "Llaves y pistolas de impacto",
+    "imagen": "TK011.jpg"
+  },
+  {
+    "id": "TK012",
+    "nombre": "Pistola de Impacto Inalámbrica",
+    "slug": "pistola-de-impacto-inalambrica",
+    "descripcion": "Pistola de impacto inalámbrica.",
+    "puntos": [],
+    "categoria": "Llaves y pistolas de impacto",
+    "imagen": "TK012.jpg"
+  },
+  {
+    "id": "TK013",
+    "nombre": "Compresor de Aire Vertical 24L - 40L - 100L y 200L",
+    "slug": "compresor-de-aire-vertical-24l-40l-100l-200l",
+    "descripcion": "Compresor de aire vertical disponible en 24 L, 40 L, 100 L y 200 L.",
+    "puntos": [],
+    "categoria": "Compresores de aire",
+    "imagen": "TK013.jpg"
+  },
+  {
+    "id": "TK014",
+    "nombre": "Compresor de Aire Italiano Trabajo Pesado 3, 5 y 7 HP",
+    "slug": "compresor-de-aire-italiano-trabajo-pesado-3-5-7-hp",
+    "descripcion": "Compresor de aire italiano para trabajo pesado en versiones de 3, 5 y 7 HP.",
+    "puntos": [],
+    "categoria": "Compresores de aire",
+    "imagen": "TK014.jpg"
+  },
+  {
+    "id": "TK015",
+    "nombre": "Compresor de 5 HP",
+    "slug": "compresor-de-5-hp",
+    "descripcion": "Compresor de 5 HP con tanque de 140 galones, motor Marathon y cabezote italiano. Incluye presostato de 250 PSI, válvula de alivio, guarda poleas y pintura electrostática, con garantía de 12 meses.",
+    "puntos": [
+      "Compresor de 5 HP",
+      "Tanque de 140 galones",
+      "Motor Marathon",
+      "Cabezote italiano",
+      "Presostato de 250 PSI",
+      "Válvula de alivio Lefoo de 1/2 pulgada",
+      "Cheque Helber",
+      "Polea de motor en hierro",
+      "Llaves de seguridad de alta calidad",
+      "Guarda poleas",
+      "Pintura electrostática",
+      "Garantía: 12 meses"
+    ],
+    "categoria": "Compresores de aire",
+    "imagen": "TK015.jpeg"
+  },
+  {
+    "id": "TK016",
+    "nombre": "Extractor de Aceite",
+    "slug": "extractor-de-aceite",
+    "descripcion": "Extractor de aceite con taza de conteo y bandeja de 10 L, que trabaja con una fuente de aire de 7.9 bar y drena a 0.6 - 0.8 bar. Garantía de 12 meses por defecto de fabricación.",
+    "puntos": [
+      "Presión de fuente de aire: 7.9 bar",
+      "Presión de drenaje de aceite: 0.6 - 0.8 bar",
+      "Consumo de gas: 150 L/min",
+      "Grado de vacío: 0 - 1 bar",
+      "Volumen de la taza de conteo: 10 L",
+      "Volumen de la bandeja: 10 L",
+      "Temperatura de trabajo del aceite: 40° a 60°",
+      "Tubo de aguja de bombeo de aceite: 6F",
+      "Garantía: 12 meses por defecto de fabricación"
+    ],
+    "categoria": "Compresores de aire",
+    "imagen": "TK016.jpeg"
+  },
+  {
+    "id": "TK017",
+    "nombre": "Vulcanizadora de Neumáticos",
+    "slug": "vulcanizadora-de-neumaticos",
+    "descripcion": "Vulcanizadora de neumáticos.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK017.jpg"
+  },
+  {
+    "id": "TK018",
+    "nombre": "Vulcanizadora Camión x7 planchas",
+    "slug": "vulcanizadora-camion-x7-planchas",
+    "descripcion": "Vulcanizadora para camión con 7 planchas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK018.jpg"
+  },
+  {
+    "id": "TK019",
+    "nombre": "Vulcanizadora Vehículo Camioneta x7 planchas",
+    "slug": "vulcanizadora-vehiculo-camioneta-x7-planchas",
+    "descripcion": "Vulcanizadora para vehículo tipo camioneta con 7 planchas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK019.jpg"
+  },
+  {
+    "id": "TK020",
+    "nombre": "Vulcanizadora Neumática Automóvil Camión con Base",
+    "slug": "vulcanizadora-neumatica-automovil-camion-con-base",
+    "descripcion": "Vulcanizadora neumática para automóvil y camión, con base.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK020.jpg"
+  },
+  {
+    "id": "TK021",
+    "nombre": "Vulcanizadora Automóvil Camión Ajustable",
+    "slug": "vulcanizadora-automovil-camion-ajustable",
+    "descripcion": "Vulcanizadora ajustable para automóvil y camión.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK021.jpg"
+  },
+  {
+    "id": "TK022",
+    "nombre": "Kit Palancas Carevaca Para Desmonte De Llantas Camión",
+    "slug": "kit-palancas-carevaca-para-desmonte-de-llantas-camion",
+    "descripcion": "Kit de palancas Carevaca para desmonte de llantas de camión.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK022.jpg"
+  },
+  {
+    "id": "TK023",
+    "nombre": "Destalonador de Neumáticos De Golpe 47\"",
+    "slug": "destalonador-de-neumaticos-de-golpe-47",
+    "descripcion": "Destalonador de neumáticos de golpe de 47 pulgadas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK023.jpg"
+  },
+  {
+    "id": "TK024",
+    "nombre": "Kit de Palancas para Montaje Desmontaje de llantas",
+    "slug": "kit-de-palancas-para-montaje-desmontaje-de-llantas",
+    "descripcion": "Kit de palancas para montaje y desmontaje de llantas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK024.jpg"
+  },
+  {
+    "id": "TK025",
+    "nombre": "Destalonador Manual de Neumáticos",
+    "slug": "destalonador-manual-de-neumaticos-025",
+    "descripcion": "Destalonador manual de neumáticos.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK025.jpg"
+  },
+  {
+    "id": "TK026",
+    "nombre": "Destalonador Manual de Neumáticos",
+    "slug": "destalonador-manual-de-neumaticos-026",
+    "descripcion": "Destalonador manual de neumáticos.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK026.jpg"
+  },
+  {
+    "id": "TK027",
+    "nombre": "Desmontadora Portátil Para Llantas De Camión",
+    "slug": "desmontadora-portatil-para-llantas-de-camion-montallantas",
+    "descripcion": "Desmontadora portátil para llantas de camión.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK027.jpg"
+  },
+  {
+    "id": "TK028",
+    "nombre": "Inspeccionadora de Llantas",
+    "slug": "inspeccionadora-de-llantas-028",
+    "descripcion": "Inspeccionadora de llantas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK028.jpg"
+  },
+  {
+    "id": "TK029",
+    "nombre": "Inspeccionadora de Llantas",
+    "slug": "inspeccionadora-de-llantas-029",
+    "descripcion": "Inspeccionadora de llantas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK029.jpg"
+  },
+  {
+    "id": "TK030",
+    "nombre": "Inspeccionador de Llantas",
+    "slug": "inspeccionador-de-llantas",
+    "descripcion": "Inspeccionador de llantas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK030.jpg"
+  },
+  {
+    "id": "TK031",
+    "nombre": "Jaula de Seguridad Para Llantas",
+    "slug": "jaula-de-seguridad-para-llantas",
+    "descripcion": "Jaula de seguridad para llantas.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK031.jpg"
+  },
+  {
+    "id": "TK032",
+    "nombre": "Regrabadora de Llantas Tipo Piña",
+    "slug": "regrabadora-de-llantas-tipo-pina",
+    "descripcion": "Regrabadora de llantas tipo piña.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK032.jpg"
+  },
+  {
+    "id": "TK033",
+    "nombre": "Máquina de Desmonte de Llantas de Camión",
+    "slug": "maquina-de-desmonte-de-llantas-de-camion",
+    "descripcion": "Máquina de desmonte de llantas de camión.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK033.jpg"
+  },
+  {
+    "id": "TK034",
+    "nombre": "Tanque Cheeta o Bazuca Despegue de Neumáticos",
+    "slug": "tanque-cheeta-o-bazuca-despegue-de-neumaticos",
+    "descripcion": "Tanque Cheeta o bazuca para despegue de neumáticos.",
+    "puntos": [],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK034.jpg"
+  },
+  {
+    "id": "TK035",
+    "nombre": "Mototool Neumático para Reparación de Llantas",
+    "slug": "mototool-neumatico-para-reparacion-de-llantas",
+    "descripcion": "Mototool neumático con carcasa de aluminio liviana y resistente, empuñadura suave de dos colores y velocidad variable. Diseñado para utilizarse con distintos accesorios de pulido en trabajos de reparación de llantas.",
+    "puntos": [
+      "Carcasa de aluminio duradera y liviana",
+      "Empuñadura suave de dos colores",
+      "Control de velocidad variable para facilitar el arranque",
+      "Gatillo con bloqueo de palanca para mayor seguridad",
+      "Manguera de aire incluida de 1,5 pies",
+      "Escape trasero",
+      "Diámetro interior del portabrocas: 0,43 pulgadas",
+      "Conector de cambio rápido: 3/8-24",
+      "Velocidad libre: 2.500 RPM",
+      "Entrada de aire: 1/4 pulgada",
+      "Diámetro interior de la manguera de aire: 3/8 pulgada",
+      "Consumo promedio de aire: 4,5 SCFM",
+      "Presión de trabajo: 90 PSI (6,3 bar)"
+    ],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK035.jpg"
+  },
+  {
+    "id": "TK036",
+    "nombre": "Elevador de Tijera de Plataforma Larga 12.000 lb TK-HX6BWF",
+    "slug": "elevador-de-tijera-de-plataforma-larga-12000-lb-tk-hx6bwf",
+    "descripcion": "Elevador de tijera de plataforma larga con capacidad de elevación de 12.000 lb, nivelación eléctrica y sistema neumático de bloqueo de seguridad. Sus plataformas cuentan con rieles para instalar gatos rodantes opcionales.",
+    "puntos": [
+      "Modelo: TK-HX6BWF",
+      "Capacidad de elevación: 12.000 lb",
+      "Plataformas largas y planas de 213 9/16 pulgadas para servicio general",
+      "Nivelación eléctrica",
+      "Sistema neumático de bloqueo de seguridad",
+      "Rieles reservados en las plataformas para gatos rodantes opcionales",
+      "Sistema de control seguro de 24 V",
+      "Bujes y rodamientos autolubricados",
+      "Alarma sonora de descenso de seguridad",
+      "Motor de aluminio con ventilador superior para evitar el sobrecalentamiento durante trabajos prolongados",
+      "Altura máxima de elevación: 82 11/16 pulgadas",
+      "Altura mínima: 14 15/16 pulgadas",
+      "Tiempo de elevación: 50 segundos",
+      "Suministro de aire: 87-116 PSI",
+      "Capacidad del motor: 3 fases x 2",
+      "Ancho de plataforma: 29 1/2 pulgadas",
+      "Peso: 10.000 lb (según dato suministrado)",
+      "Alimentación eléctrica: según las necesidades del cliente",
+      "Gato rodante opcional"
+    ],
+    "categoria": "Elevadores automotrices",
+    "imagen": "TK036.jpg"
+  },
+  {
+    "id": "TK037",
+    "nombre": "Elevador de Tijera para Alineación TK 35L",
+    "slug": "elevador-de-tijera-para-alineacion-tk-35l",
+    "descripcion": "Elevador electrohidráulico de tijera para alineación, fabricado con equipos de control numérico para lograr alta precisión. Cuenta con una instalación de acabado uniforme, componentes electrónicos importados y recubrimiento de pintura en polvo aplicado mediante tecnología electrostática.",
+    "puntos": [
+      "Componentes del elevador electrohidráulico fabricados con equipos de control numérico de alta precisión",
+      "Plataformas con el mismo ancho que las vigas transversales para reducir la separación entre el elevador y el foso",
+      "Componentes electrónicos del gabinete de control importados, estables y confiables",
+      "Acabado con pintura en polvo y tratamiento electrostático, más resistente a rayones y desprendimientos que la pintura convencional",
+      "Funcionamiento silencioso",
+      "Longitud de plataforma: 45.000 mm (dato original suministrado)",
+      "Ancho de plataforma: 600 mm",
+      "Distancia entre plataformas: 800-900 mm",
+      "Altura mínima: 330 mm",
+      "Altura de elevación: 1.850 mm",
+      "Altura de elevación del gato central: 500 mm",
+      "Alimentación eléctrica: 220 V / 380 V",
+      "Tiempo aproximado de elevación: 12 segundos",
+      "Peso neto: 2.300 kg",
+      "Potencia del motor: 3 HP",
+      "Peso del elevador: 4000 gs (dato original suministrado)",
+      "Potencia del motor: 2,2 kW"
+    ],
+    "categoria": "Elevadores automotrices",
+    "imagen": "TK037.jpg"
+  },
+  {
+    "id": "TK038",
+    "nombre": "Elevador de Tijera de Plataforma Larga 10.000 lb TK-5615",
+    "slug": "elevador-de-tijera-de-plataforma-larga-10000-lb-tk-5615",
+    "descripcion": "Elevador de tijera de plataforma larga con capacidad de 10.000 lb. Permite instalación empotrada o sobre el piso con rampas de acceso opcionales, y ofrece nivelación eléctrica o manual.",
+    "puntos": [
+      "Modelo: TK-5615",
+      "Capacidad de elevación: 10.000 lb",
+      "Longitud de plataforma: 210 pulgadas",
+      "Nivelación eléctrica o manual",
+      "Instalación empotrada o sobre el piso con rampas de acceso opcionales",
+      "Sistema neumático de bloqueo de seguridad",
+      "Rieles reservados en las plataformas para gatos rodantes opcionales tipo C",
+      "Sistema de control seguro de 24 V",
+      "Bujes y rodamientos autolubricados",
+      "Alarma sonora de descenso de seguridad",
+      "Motor de aluminio con ventilador superior para evitar el sobrecalentamiento durante trabajos prolongados",
+      "Altura máxima de elevación: 81 1/8 pulgadas",
+      "Altura mínima: 14 3/16 pulgadas",
+      "Tiempo de elevación: 50 segundos",
+      "Suministro de aire: 87-116 PSI",
+      "Capacidad del motor: 3 fases / 5 HP",
+      "Ancho de plataforma: 24 pulgadas",
+      "Alimentación eléctrica: según las necesidades del cliente",
+      "Gato rodante opcional"
+    ],
+    "categoria": "Elevadores automotrices",
+    "imagen": "TK038.jpg"
+  },
+  {
+    "id": "TK039",
+    "nombre": "Elevador de Tijera de Elevación Completa 8.000 lb TK-1504",
+    "slug": "elevador-de-tijera-de-elevacion-completa-8000-lb-tk-1504",
+    "descripcion": "Elevador de tijera de elevación completa con capacidad de 8.000 lb y diseño para instalación empotrada. Incorpora sistema de nivelación automática o eléctrica y bloqueo de seguridad con liberación neumática.",
+    "puntos": [
+      "Modelo: TK-1504",
+      "Capacidad de elevación: 8.000 lb",
+      "Instalación empotrada",
+      "Sistema de nivelación automática o nivelación eléctrica disponible",
+      "Sistema neumático de liberación del bloqueo de seguridad",
+      "Plataformas extensibles para vehículos largos",
+      "Cilindros duraderos en cada columna con válvulas antisobretensión",
+      "Sistema de control seguro de 24 V",
+      "Interruptor de límite de altura",
+      "Alarma sonora de descenso de seguridad",
+      "Acabado con pintura en polvo",
+      "Bujes y rodamientos autolubricados",
+      "Motor de aluminio con ventilador superior para evitar el sobrecalentamiento durante trabajos prolongados",
+      "Altura máxima de elevación: 83 7/8 pulgadas",
+      "Altura mínima: 13 pulgadas",
+      "Tiempo de elevación: 50 segundos",
+      "Suministro de aire: 87-116 PSI",
+      "Capacidad del motor: 3 HP / 5 HP",
+      "Ancho de plataforma: 21 5/8 pulgadas",
+      "Peso: 1.630 lb (aprox. 739 kg)",
+      "Alimentación eléctrica: según las necesidades del cliente"
+    ],
+    "categoria": "Elevadores automotrices",
+    "imagen": "TK039.jpg"
+  },
+  {
+    "id": "TK040",
+    "nombre": "Elevador de Dos Columnas TK-44 C",
+    "slug": "elevador-de-dos-columnas-tk-44-c",
+    "descripcion": "Elevador automotriz de dos columnas con capacidad de 4 toneladas, diseñado especialmente para trabajos de alineación, desmontaje de llantas y revisión de chasis. Cuenta con columnas y plataformas de acero, componentes cortados con tecnología láser y doble protección de seguridad.",
+    "puntos": [
+      "Capacidad: 4 toneladas",
+      "Columnas fabricadas en acero de 5 mm",
+      "Plataformas de acero de 8 mm",
+      "Componentes cortados con tecnología láser para lograr tolerancias mínimas entre las piezas móviles",
+      "Especial para procedimientos de alineación, desmontaje de llantas y revisión de chasis",
+      "Freno manual",
+      "Doble protección de seguridad para el operador y el equipo",
+      "Componente antifricción en el eje de rotación, fabricado mediante corte láser, para un funcionamiento suave y duradero",
+      "Incluye placas laterales para extender las ruedas traseras",
+      "Posición ajustable para discos de alineación",
+      "Compatible con equipos de alineación grandes, medianos y pequeños",
+      "Altura de elevación: 25 cm + 190 cm",
+      "Presión hidráulica: 2.320 PSI",
+      "Motor: 2,2 kW",
+      "Voltaje: 380 V / 220 V",
+      "Longitud de plataformas: 4,56 m"
+    ],
+    "categoria": "Elevadores automotrices",
+    "imagen": "TK040.jpg"
+  },
+  {
+    "id": "TK041",
+    "nombre": "Multiplicador de Fuerza para Tuercas de Rueda",
+    "slug": "multiplicador-de-fuerza-para-tuercas-de-rueda",
+    "descripcion": "Herramienta manual multiplicadora de fuerza diseñada para aflojar tuercas de ruedas de camiones y tractores cuando se requiere mayor esfuerzo o no se dispone de una llave de impacto, compresor o fuente de energía. Su diseño ergonómico y portátil facilita su transporte y uso.",
+    "puntos": [
+      "Multiplica la fuerza aplicada para aflojar tuercas de ruedas",
+      "Útil para cambiar ruedas de camiones y tractores",
+      "No requiere llave de impacto ni compresor",
+      "Puede utilizarse en lugares sin suministro eléctrico",
+      "Diseño ergonómico",
+      "Liviano y fácil de transportar",
+      "Ayuda a reducir el esfuerzo y el tiempo durante el cambio de ruedas"
+    ],
+    "categoria": "Herramientas de montallantas",
+    "imagen": "TK041.jpg"
+  }
+]

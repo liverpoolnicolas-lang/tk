@@ -1,0 +1,18 @@
+/* ───────────────────────────────────────────
+   ETIQUETA "NUEVO PRODUCTO"
+   Se activa con "nuevo": true en public/productos.json
+   (tarjetas de producto y página de producto)
+─────────────────────────────────────────── */
+@keyframes promoPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(110, 20, 35, 0.5); }
+  50%      { box-shadow: 0 0 0 9px rgba(110, 20, 35, 0); }
+}
+
+.promo-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--vino); color: #fff;
+  font-size: 12px; font-weight: 800;
+  padding: 6px 14px; border-radius: 999px;
+  animation: promoPulse 1.9s infinite;
+}
+.promo-badge--inline { align-self: flex-start; }
