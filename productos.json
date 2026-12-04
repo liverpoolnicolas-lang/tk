@@ -539,5 +539,111 @@
     ],
     "categoria": "Herramientas de montallantas",
     "imagen": "TK041.jpg"
+  },
+  {
+    "id": "TK042",
+    "nombre": "Gato Hidráulico Tipo Zorra Largo 10 Toneladas",
+    "slug": "gato-hidraulico-tipo-zorra-largo-10-toneladas",
+    "descripcion": "Gato hidráulico tipo zorra largo con capacidad de 10 toneladas, diseñado para trabajos profesionales que requieren durabilidad y alto rendimiento.",
+    "puntos": [
+      "Capacidad: 10 toneladas",
+      "Altura mínima: 160 mm",
+      "Altura máxima: 560 mm",
+      "Largo: 1.560 mm",
+      "Peso: 166 kg",
+      "Alta durabilidad",
+      "Máximo rendimiento",
+      "Calidad profesional",
+      "Tecnología avanzada"
+    ],
+    "categoria": "Gatos y grúas hidráulicas",
+    "imagen": "TK042.jpg"
+  },
+  {
+    "id": "TK043",
+    "nombre": "Grúa Hidráulica 3 Toneladas",
+    "slug": "grua-hidraulica-3-toneladas",
+    "descripcion": "Grúa hidráulica de 3 toneladas con construcción de acero pesado, brazo reforzado y ruedas de acero para trabajos de elevación.",
+    "puntos": [
+      "Código: 3TC",
+      "Capacidad: 3 toneladas",
+      "Construcción de acero pesado",
+      "Brazo reforzado",
+      "Ruedas de acero",
+      "Gancho de acero pesado con pestillo de seguridad"
+    ],
+    "categoria": "Gatos y grúas hidráulicas",
+    "imagen": "TK043.jpg"
+  },
+  {
+    "id": "TK044",
+    "nombre": "Gato Hidráulico Largo Ram 12 Toneladas",
+    "slug": "gato-hidraulico-largo-ram-12-toneladas",
+    "descripcion": "Gato hidráulico largo tipo Ram con capacidad de 12 toneladas y un rango de altura de elevación de 30 a 220 cm.",
+    "puntos": [
+      "Capacidad: 12 toneladas",
+      "Tipo: Largo Ram",
+      "Altura de elevación: 30-220 cm",
+      "Peso: 85 kg"
+    ],
+    "categoria": "Gatos y grúas hidráulicas",
+    "imagen": "TK044.jpg"
+  },
+  {
+    "id": "TK045",
+    "nombre": "Elevador de Cuatro Columnas 12 Toneladas para Camión",
+    "slug": "elevador-de-cuatro-columnas-12-toneladas-para-camion",
+    "descripcion": "Elevador automotriz de cuatro columnas con capacidad de 12 toneladas, preparado para trabajos de alineación en automóviles, camionetas y camiones. Cuenta con estructura reforzada y pasarelas de 700 mm.",
+    "puntos": [
+      "Tipo: Elevador de cuatro columnas",
+      "Capacidad: 12 toneladas",
+      "Aplicación: automóvil, camioneta y camión",
+      "Listo para alineación",
+      "Estructura reforzada",
+      "Largo: 6.300 mm",
+      "Altura de elevación: 1.700 mm",
+      "Voltaje: 220 V",
+      "Ancho de pasarelas: 700 mm",
+      "Rolling jack: 5 toneladas",
+      "Platos deslizantes traseros",
+      "Platos giratorios delanteros",
+      "Calidad profesional",
+      "Tecnología avanzada"
+    ],
+    "categoria": "Elevadores automotrices",
+    "imagen": "TK045.jpg"
+  },
+  {
+    "id": "TK046",
+    "nombre": "Analizador de 4 Gases",
+    "slug": "analizador-de-4-gases",
+    "descripcion": "Analizador de cuatro gases fabricado en Corea, con impresora integrada para realizar mediciones precisas y obtener resultados de respuesta rápida.",
+    "puntos": [
+      "Analiza CO, HC, CO2 y O2",
+      "Impresora integrada",
+      "Fabricado en Corea",
+      "Medición precisa",
+      "Respuesta rápida",
+      "Tecnología avanzada",
+      "Confiable y duradero"
+    ],
+    "categoria": "Equipos de diagnóstico automotriz",
+    "imagen": "TK046.jpg"
+  },
+  {
+    "id": "TK047",
+    "nombre": "Compresor Ingersoll Rand de 5 HP y 80 Galones",
+    "slug": "compresor-ingersoll-rand-5-hp-80-galones",
+    "descripcion": "Compresor industrial Ingersoll Rand de 5 HP y tanque de 80 galones, diseñado para aplicaciones de uso pesado.",
+    "puntos": [
+      "Marca: Ingersoll Rand",
+      "Potencia: 5 HP",
+      "Capacidad del tanque: 80 galones",
+      "Voltaje: 220 V",
+      "Uso industrial",
+      "Diseñado para trabajo pesado"
+    ],
+    "categoria": "Compresores de aire",
+    "imagen": "TK047.jpg"
   }
 ]
